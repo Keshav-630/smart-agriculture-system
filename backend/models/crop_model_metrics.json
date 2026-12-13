@@ -1,0 +1,21 @@
+{
+  "holdout_accuracy": 0.9977,
+  "macro_precision": 0.9978,
+  "macro_recall": 0.9977,
+  "macro_f1": 0.9977,
+  "cv_accuracy_mean": 0.9955,
+  "cv_accuracy_std": 0.0032,
+  "dataset": "Kaggle Crop Recommendation",
+  "rows": 2200,
+  "crops": 22,
+  "importance": {
+    "rainfall": 0.233,
+    "humidity": 0.212,
+    "k": 0.174,
+    "p": 0.145,
+    "n": 0.106,
+    "temperature": 0.074,
+    "ph": 0.057
+  },
+  "note": "Accuracy is measured on unseen rows of this dataset. Real fields are noisier, so expect lower accuracy in practice."
+}

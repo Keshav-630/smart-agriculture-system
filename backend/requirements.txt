@@ -1,0 +1,12 @@
+flask>=3.0
+flask-cors>=4.0
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+joblib>=1.3
+requests>=2.31
+reportlab>=4.0
+python-dotenv>=1.0
+pytest>=8.0
+# optional: private Google Sheets through a service account
+# gspread>=6.0
